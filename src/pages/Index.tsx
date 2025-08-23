@@ -1,12 +1,15 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import { TodoApp } from '@/components/todo/TodoApp';
 
 const Index = () => {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="text-4xl font-bold mb-4">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
-      </div>
+    <div className="min-h-screen bg-gradient-subtle">
+      <TodoApp className="pt-8 pb-16" />
+      
+      {/* Footer */}
+      <footer className="text-center text-muted-foreground text-sm pb-8">
+        <p>Built with React, TypeScript, and Tailwind CSS</p>
+        <p className="mt-1">Component-based architecture inspired by React's design principles</p>
+      </footer>
     </div>
   );
 };
